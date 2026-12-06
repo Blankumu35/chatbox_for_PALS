@@ -1,6 +1,6 @@
 
 
-[![Watch the demo: AI worksheet generation and editing in PALS](demo/thumbnail.png)](demo/pals-demo.mp4)
+<video src="https://github.com/Blankumu35/chatbox_for_PALS/raw/main/demo/pals-demo.mp4" poster="https://github.com/Blankumu35/chatbox_for_PALS/raw/main/demo/thumbnail.png" controls muted width="100%"></video>
 
 **[Watch the demo (3 min, with voiceover and captions)](demo/pals-demo.mp4)** · [Captions (.srt)](demo/pals_captions.srt) · [Narration script](demo/pals_voiceover_script.txt)
 
