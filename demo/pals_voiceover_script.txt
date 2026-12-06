@@ -1,0 +1,19 @@
+[00:00] This is the PALS worksheet builder. Normally you build a worksheet by hand: create a page, drag in a field, and type each question.
+
+[00:27] Now there's a Generate with AI panel right beside the builder, with example prompts to get you started.
+
+[00:46] I can ask for changes in plain English. Instead of regenerating the whole worksheet, the AI returns only the edits. First, I remove the first question.
+
+[01:02] Next, add three questions related to ALS. Only the new questions are inserted, and nothing else changes.
+
+[01:19] Rename the first page to ALS. A small edit like this no longer rewrites the entire worksheet.
+
+[01:33] Delete the first section. The change is applied instantly, and the rest of the page stays as it was.
+
+[01:49] Add a question about medication adherence on a new page. Every edit is validated before it's applied.
+
+[02:06] Then add three more questions about medication adherence. They land in the right place, and I stay on the page I'm working on.
+
+[02:30] And if I want a clean slate, I can simply say: delete everything.
+
+[02:48] Worksheets can also be imported from the library. Because only the changes travel, token usage drops by at least fifty percent.

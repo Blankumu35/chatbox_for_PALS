@@ -1,0 +1,83 @@
+1
+00:00:00,800 --> 00:00:02,915
+This is the PALS worksheet builder.
+
+2
+00:00:02,965 --> 00:00:05,327
+Normally you build a worksheet by hand:
+
+3
+00:00:05,377 --> 00:00:08,729
+create a page, drag in a field, and type each question.
+
+4
+00:00:27,000 --> 00:00:33,073
+Now there's a Generate with AI panel right beside the builder, with example prompts to get you started.
+
+5
+00:00:46,000 --> 00:00:48,580
+I can ask for changes in plain English.
+
+6
+00:00:48,630 --> 00:00:53,638
+Instead of regenerating the whole worksheet, the AI returns only the edits.
+
+7
+00:00:53,688 --> 00:00:55,998
+First, I remove the first question.
+
+8
+00:01:02,000 --> 00:01:04,718
+Next, add three questions related to ALS.
+
+9
+00:01:04,768 --> 00:01:08,905
+Only the new questions are inserted, and nothing else changes.
+
+10
+00:01:19,000 --> 00:01:20,920
+Rename the first page to ALS.
+
+11
+00:01:20,970 --> 00:01:25,201
+A small edit like this no longer rewrites the entire worksheet.
+
+12
+00:01:33,000 --> 00:01:34,458
+Delete the first section.
+
+13
+00:01:34,508 --> 00:01:38,923
+The change is applied instantly, and the rest of the page stays as it was.
+
+14
+00:01:49,000 --> 00:01:52,343
+Add a question about medication adherence on a new page.
+
+15
+00:01:52,393 --> 00:01:55,009
+Every edit is validated before it's applied.
+
+16
+00:02:06,000 --> 00:02:09,267
+Then add three more questions about medication adherence.
+
+17
+00:02:09,317 --> 00:02:13,225
+They land in the right place, and I stay on the page I'm working on.
+
+18
+00:02:30,000 --> 00:02:32,679
+And if I want a clean slate, I can simply say:
+
+19
+00:02:32,729 --> 00:02:33,747
+delete everything.
+
+20
+00:02:48,000 --> 00:02:50,945
+Worksheets can also be imported from the library.
+
+21
+00:02:50,995 --> 00:02:55,651
+Because only the changes travel, token usage drops by at least fifty percent.
