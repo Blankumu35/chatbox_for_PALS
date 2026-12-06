@@ -1,6 +1,8 @@
 
 
-https://github.com/user-attachments/assets/0de406b0-d6b5-4731-816a-5d3dc6ca777d
+[![Watch the demo: AI worksheet generation and editing in PALS](demo/thumbnail.png)](demo/pals-demo.mp4)
+
+**[Watch the demo (3 min, with voiceover and captions)](demo/pals-demo.mp4)** · [Captions (.srt)](demo/pals_captions.srt) · [Narration script](demo/pals_voiceover_script.txt)
 
 
 
